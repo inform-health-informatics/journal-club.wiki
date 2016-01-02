@@ -1,0 +1,1 @@
+Notes here about how to use [Pandoc](http://pandoc.org) to convert from markdown to a presentation.
