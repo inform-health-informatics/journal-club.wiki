@@ -8,8 +8,8 @@ There are two methods: creating and editing the page online (the easiest), and c
 
 ## Online
 
-1. Go to https://github.com/datascibc/datasci4docs/wiki (this wiki)
-2. Click the green [**New Page**](https://github.com/datascibc/datasci4docs/wiki/_new) button
+1. Go to https://github.com/uclh-critical-care/journal-club/wiki (this wiki)
+2. Click the green [**New Page**](https://github.com/uclh-critical-care/journal-club/wiki/_new) button
 3. Enter your page title
 4. Write your content
 5. Enter a brief note in the **Edit Message** box. If this is a new page then _'Created new page on my favourite topic'_, or if this an edit to an existing page then simply note what you did.
@@ -18,9 +18,9 @@ There are two methods: creating and editing the page online (the easiest), and c
 ## On your own computer
 
 1. Copy the wiki to your own computer (called [cloning](https://help.github.com/articles/github-glossary/) in git parlance)
-    - if your comfortable at the command line then just type `git clone https://github.com/datascibc/datasci4docs.wiki.git` at the command line (after navigating to an appropriate folder)
-    - otherwise just install the [Github Desktop app](https://desktop.github.com) (available for Mac and Windows); log in to your account; then go back to your browser and the wiki page and  click the [**Clone in Desktop**](github-mac://openRepo/https://github.com/datascibc/datasci4docs.wiki) button
-2. Create a new file in the folder (directory) `datasci4docs.wiki` using a text editor --- both Notepad (Windows) and or TextEdit (Mac OSX) are free apps included with the operating system, or download [Atom](https://atom.io) (also free, and from GitHub).
+    - if your comfortable at the command line then just type `git clone https://github.com/uclh-critical-care/journal-club.wiki.git` at the command line (after navigating to an appropriate folder)
+    - otherwise just install the [Github Desktop app](https://desktop.github.com) (available for Mac and Windows); log in to your account; then go back to your browser and the wiki page and  click the **Clone in Desktop** button
+2. Create a new file in the folder (directory) `journal-club.wiki` using a text editor --- both Notepad (Windows) and or TextEdit (Mac OSX) are free apps included with the operating system, or download [Atom](https://atom.io) (also free, and from GitHub).
     - name the file in a memorable way as this will also become the text that you use if you wish to [link](https://github.com/gollum/gollum/wiki#link-tag) your page elsewhere in the wiki.<sup>[1](#fn1)</sup>
     - use the `.md` (for markdown) as the file extension
 
