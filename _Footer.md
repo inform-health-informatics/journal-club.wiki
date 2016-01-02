@@ -1,2 +1,2 @@
-Please contact [Steve Harris](emailto:git@steveharris.me) if you have any questions.
+Please contact [Steve Harris](emailto:doc@steveharris.me) if you have any questions.
  

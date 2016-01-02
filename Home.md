@@ -1,34 +1,12 @@
-Welcome to the datasci4docs wiki! 
+Welcome to the wiki for the Critical Care Journal Club at UCLH.
 
-We are going to set-up and run a 'data carpentry' style course for clinicians with a specific focus on critical care. Some of the sessions will be developed, presented, tested, and modified at the regular _datascibc_ weekly meetings.
+The short plan is to stop adding to the graveyard of powerpoint presentations on a shared drive, and create a living document that will remain relevant and useful.
 
-To attract a good audience and make sure the course is worthwhile for all then
+We are encouraging trainees to create a single wiki page in place of the a presentation. In fact, with a bit of [juggling](markdown-presentations-via-pandoc) we will be able to convert each wiki page into a presentation too.
 
-- it will map to specific parts of the RCOA and FICM curriculum
-- we will make available a variety of data sets for all (but encourage people to bring their own data and make it available for sharing and hosting) -  we could provide the environment for this (?via figshare or similar).
+You'll need to quickly read the [[Wiki - Quick Start]] guide.
 
-## Possible 'introductory' sessions
+Please also remember to add your presentation to the [[presentation archive|archive-list]].
 
-- excel sheets done right
-- tidying data in R
-- inspecting and simple data visualisation
-- statistics (perhaps done by following the format of 'Statistics done wrong' by Alex Reinhart)
-- R markdown and programmers notebooks / reproducible research
 
-## Possible advanced sessions
 
-- SQL
-- Git
-- command line intro
-
-## Future ideas
-
-- A datascibc 'hackathon'
-
-***
-
-You'll need to review
-
-- [[Pre-course preparation]]
-- [[Course Programme]]
-- [[Useful resources and links]]

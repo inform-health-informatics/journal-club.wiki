@@ -6,4 +6,4 @@
 
 ### How do I get in contact?
 
-Contact us on [twitter](https://twitter.com/datascibc) or via [email](datascibc@steveharris.me).
+Contact us via [email](datascibc@steveharris.me) or come and find us on T03 at [UCLH](http://www.uclh.nhs.uk/OurServices/ServiceA-Z/CRITC/Pages/Home.aspx).
