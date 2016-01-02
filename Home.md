@@ -7,6 +7,3 @@ We are encouraging trainees to create a single wiki page in place of the a prese
 You'll need to quickly read the [[Wiki - Quick Start]] guide.
 
 Please also remember to add your presentation to the [[presentation archive|archive-list]].
-
-
-
