@@ -1,4 +1,5 @@
 * [[Home]]
+    - [[Rota for the journal club]]
     - [[Wiki - quick start]]
     - [[Useful resources and links]]
 
