@@ -2,8 +2,10 @@ Welcome to the wiki for the Critical Care Journal Club at UCLH.
 
 The short plan is to stop adding to the graveyard of powerpoint presentations on a shared drive, and create a living document that will remain relevant and useful.
 
-We are encouraging trainees to create a single wiki page in place of the a presentation. In fact, with a bit of [[juggling|markdown-presentations-via-pandoc]] we will be able to convert each wiki page into a presentation too.
+We are encouraging trainees to create a single mini-web page in place of a presentation. You then present your web page.
 
-You'll need to quickly read the [[Wiki - Quick Start]] guide.
+We will add your presentation to the [[presentation archive|archive-list]] here for now, but the eventual destination will be a UCLH Critical Care 'knowledge' site.
 
-Please also remember to add your presentation to the [[presentation archive|archive-list]].
+---
+
+* [[Rota for journal club]]
