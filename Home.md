@@ -10,3 +10,4 @@ We will add your presentation to the [[presentation archive|archive-list]] here 
 
 * [Dropbox folder for articles](https://www.dropbox.com/sh/by74a4l2s72st4u/AADFBLe91wVouYNBdEWV-Xsia?dl=0)
 * [[Rota for journal club]]
+* [[Resources for Evidence Based Appraisal]]
