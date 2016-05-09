@@ -13,3 +13,4 @@ We will add your presentation to the [[presentation archive|archive-list]] here 
 * [[Resources for Evidence Based Appraisal]]
 * [Zotero library for journal club](https://www.zotero.org/groups/uclh-icu)
 
+You'll need to [email me](mailto:questions@steveharris.me) to be added to the journal club [Zotero library](https://www.zotero.org/groups/uclh-icu) to be able to see the available articles.
