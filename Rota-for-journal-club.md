@@ -11,9 +11,7 @@
 * Week 16: (19 Apr) - Ma
 * Week 17: (26 Apr) - Raza
 * Week 18: (3 May) - Hall
-
 * Week 19: (10 May) - NO JOURNAL CLUB
-
 * Week 20: (17 May) Lonsdale 
 * Week 21: (24 May) Inglis 
 * Week 22: (31 May) Catling
